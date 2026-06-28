@@ -1,0 +1,33 @@
+{
+  "name": "task-tracker-backend",
+  "version": "1.0.0",
+  "description": "Production-ready backend scaffold for Task Tracker application",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --dns-result-order=ipv4first src/server.js",
+    "dev": "nodemon --dns-result-order=ipv4first src/server.js",
+    "lint": "eslint \"src/**/*.js\"",
+    "lint:fix": "eslint \"src/**/*.js\" --fix",
+    "format": "prettier --write \"src/**/*.js\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.5.2",
+    "express-validator": "^7.3.2",
+    "helmet": "^7.1.0",
+    "hpp": "^0.2.3",
+    "mongoose": "^8.4.1",
+    "morgan": "^1.10.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.5.0",
+    "eslint-config-prettier": "^9.1.0",
+    "nodemon": "^3.1.4",
+    "prettier": "^3.3.2"
+  }
+}
